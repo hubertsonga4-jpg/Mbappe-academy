@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Project Mbappe Academy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header and Navigation -->
+    <header>
+        <div class="header-container">
+            <a href="Assessment.html" class="logo">⚽ Project Mbappe Academy</a>
+            <nav>
+                <a href="Assessment.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html" class="active">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Hero Section for Contact -->
+        <section class="hero">
+            <h1>Contact Us</h1>
+            <p>Get in touch with Project Mbappe Academy</p>
+        </section>
+
+        <!-- Contact Information & Form -->
+        <section>
+            <h2>Get In Touch</h2>
+            
+            <div class="contact-wrapper">
+                <!-- Contact Information -->
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <p>
+                        <strong>Phone:</strong> +250 (0) 785 545 659
+                    </p>
+                    <p>
+                        <strong>Email:</strong> <a href="mailto:info@projectmbappeacademy.com" style="color: #2E8B57; text-decoration: none; font-weight: 600;">info@projectmbappeacademy.com</a>
+                    </p>
+                    <p>
+                        <strong>Office Hours:</strong><br>
+                        Monday - Friday: 8:00 AM - 5:00 PM<br>
+                        Saturday: 9:00 AM - 2:00 PM<br>
+                        Sunday: Closed
+                    </p>
+
+                    <h3>Business Address</h3>
+                    <p>
+                        Project Mbappe Academy<br>
+                        Academy Grounds, Kimironko kwa mushimire<br>
+                        Kigali, Rwanda 00250<br>
+                        East Africa
+                    </p>
+
+                    <h3>Follow Us On Social Media</h3>
+                    <p style="margin-bottom: 15px;">Connect with us to stay updated on new products and company news.</p>
+                    <div class="social-links">
+        
+                        <a href="https://www.instagram.com/m.hubert___/" title="Instagram" target="_blank">📷</a>
+                        <a href="https://twitter.com/RwandaCoffee" title="Twitter" target="_blank">𝕏</a>
+                        <a href="https://www.tiktok.com/@thatboy.1238" title="TikTok" target="_blank">♪</a>
+                    </div>
+                    <p style="margin-top: 20px; font-size: 13px; color: #999;">
+                        * Social media links direct to academy profiles. Click to visit and follow us.
+                    </p>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form">
+                    <h3>Send Us a Message</h3>
+                    <form id="contactForm" onsubmit="handleSubmit(event)">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required placeholder="Your full name">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+250 (0) xxx xxx xxx">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <input type="text" id="subject" name="subject" required placeholder="How can we help you?">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" required placeholder="Please write your message here..."></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="inquiry">Type of Inquiry *</label>
+                            <select id="inquiry" name="inquiry" required style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 5px; font-size: 14px;">
+                                <option value="">Select an option</option>
+                                <option value="Registration">Registration</option>
+                                <option value="More Information">More Information</option>
+                                <option value="partnership">Partnership Opportunity</option>
+                                <option value="feedback">Feedback</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <button type="submit">Send Message</button>
+                        </div>
+
+                        <p style="font-size: 12px; color: #999; text-align: center;">
+                            * Required fields. We will respond to your message within 24 hours.
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Location Map -->
+        <section>
+            <h2>Our Location</h2>
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3969.1234567890123!2d30.08934567890123!3d-1.9538765432109876!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x19c1a2b3c4d5e6f7%3A0xabcdef1234567890!2sKimironko%20Kigali%20Rwanda!5e0!3m2!1sen!2s!4v1" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <p style="text-align: center; color: #666; margin-top: 20px; font-size: 14px;">
+                <em>Map showing Project Mbappe Academy location in Kimironko kwa mushimire</em>
+            </p>
+        </section>
+
+        <!-- FAQ Section -->
+        <section>
+            <h2>Frequently Asked Questions</h2>
+            <div style="display: grid; gap: 20px; padding: 30px 0;">
+                <div style="background: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+                    <h3 style="color: #2E8B57; margin-bottom: 10px;">Q: What are your training schedules?</h3>
+                    <p>A: Training sessions run throughout the week across age groups. See the programs page for session times and match schedules.</p>
+                </div>
+
+                <div style="background: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+                    <h3 style="color: #2E8B57; margin-bottom: 10px;">Q: How do trials and admissions work?</h3>
+                    <p>A: We hold periodic trials; interested players can apply via the contact form or email for upcoming trial dates and selection criteria.</p>
+                </div>
+
+                <div style="background: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+                    <h3 style="color: #2E8B57; margin-bottom: 10px;">Q: What do I need to bring to trials?</h3>
+                    <p>A: Players should bring appropriate boots, shin guards, water, and completed registration forms. Arrive 30 minutes early for check-in.</p>
+                </div>
+
+                <div style="background: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+                    <h3 style="color: #8B4513; margin-bottom: 10px;">Q: Are your products certified organic?</h3>
+                    <p>A: Many of our coffees are produced using organic farming methods. We are in the process of obtaining official organic certification for all our products. Check individual product descriptions for current certifications.</p>
+                </div>
+
+                <div style="background: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+                    <h3 style="color: #8B4513; margin-bottom: 10px;">Q: Can I visit the coffee farm?</h3>
+                    <p>A: Yes! We offer farm tours by appointment for groups of 5 or more. Tours include a guided walk through the coffee plantations, processing facility visit, and tasting session. Contact us to book your tour.</p>
+                </div>
+
+                <div style="background: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+                    <h3 style="color: #8B4513; margin-bottom: 10px;">Q: What payment methods do you accept?</h3>
+                    <p>A: We accept credit cards, debit cards, bank transfers, and mobile money payments (MTN Mobile Money, Airtel Money). All transactions are secure and encrypted.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p><strong>&copy; 2026 Project Mbappe Academy. All rights reserved.</strong></p>
+            <p>Developing young football talent through coaching, competition, and community programs.</p>
+            <p>For inquiries: info@projectmbappeacademy.com</p>
+        </div>
+    </footer>
+
+    <!-- Form Submission Handler -->
+    <script>
+        function handleSubmit(event) {
+            event.preventDefault();
+            
+            // Get form data
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const subject = document.getElementById('subject').value;
+            
+            // Show confirmation message
+            alert(`Thank you, ${name}! Your message has been received. We will contact you at ${email} within 24 hours.`);
+            
+            // Reset form
+            document.getElementById('contactForm').reset();
+        }
+    </script>
+</body>
+</html>
